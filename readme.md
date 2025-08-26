@@ -1,15 +1,13 @@
 <h1 align="center">Hi 👋, I'm Quentin</h1>
 <h3 align="center">A fullstack developer from France.</h3>
 
-- 🔭 I’m currently working on [Concert web scraper](https://github.com/quentinmathieu/concert-web-scraper) & [TripwizU](https://github.com/TripwizU)
+- 🔭 I’m currently working on personal projects
 
-- 🌱 I’m currently learning **Spring boot & React**
+- 🌱 I’m currently learning **Rust**
 
 - 📫 How to reach me **quentin.mathieu33@gmail.com**
-
-- 📄 Know about my experiences [https://cv.quentin-mathieu.fr/](https://cv.quentin-mathieu.fr/)
-
-- ⚡ **I'm also a web developer trainer ([DWWM](https://www.banque.di.afpa.fr/EspaceEmployeursCandidatsActeurs/EGPResultat.aspx?ct=01280m04&cd=&cr=&type=t)) !**
+  
+- ⚡ **I'm also a web developer trainer (CDA / [DWWM](https://www.banque.di.afpa.fr/EspaceEmployeursCandidatsActeurs/EGPResultat.aspx?ct=01280m04&cd=&cr=&type=t)) !**
 
 
 <h3 align="left">Languages and Tools:</h3>
