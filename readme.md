@@ -3,8 +3,6 @@
 
 - 🔭 I’m currently working on personal projects
 
-- 🌱 I’m currently learning **Rust**
-
 - 📫 How to reach me **quentin.mathieu33@gmail.com**
   
 - ⚡ **I'm also a web developer trainer (CDA / [DWWM](https://www.banque.di.afpa.fr/EspaceEmployeursCandidatsActeurs/EGPResultat.aspx?ct=01280m04&cd=&cr=&type=t)) !**
